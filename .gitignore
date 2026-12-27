@@ -1,0 +1,5 @@
+output-repo/
+__pycache__/
+*.py[cod]
+.DS_Store
+*.egg-info/
